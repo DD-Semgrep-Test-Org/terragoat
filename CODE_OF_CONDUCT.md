@@ -1,6 +1,6 @@
 # Contributor Covenant Code of Conduct
 
-Customimzed from Russia with love!
+Customimzed from the Moon with love!
 
 ## Our Pledge
 
